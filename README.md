@@ -72,7 +72,7 @@ Coinbase is a leading cryptocurrency platform providing trading, custody, and pa
 
 Everything profiled for Coinbase is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/coinbase/](https://apis.io/providers/coinbase/)** — or go straight to one of the APIs or properties below.
 
-### APIs (35)
+### APIs (72)
 
 - [Coinbase Wallet SDK](https://apis.io/apis/coinbase/wallet-sdk/) — The Coinbase Wallet SDK allows developers to integrate Coinbase Wallet connectivity into decentralized applications. It provides a streamlined interface for…
 - [Coinbase Data API](https://apis.io/apis/coinbase/data-api/) — The Coinbase Data API provides developers with access to cryptocurrency market data, blockchain analytics, and pricing information. It delivers real-time…
@@ -86,29 +86,66 @@ Everything profiled for Coinbase is published on APIs.io rather than in this rep
 - [Coinbase Buy API](https://apis.io/apis/coinbase/coinbase-buy-api/) — Endpoints for discovering buy options, generating buy quotes, and retrieving buy configuration for fiat-to-crypto purchases.
 - [Coinbase Charges API](https://apis.io/apis/coinbase/coinbase-charges-api/) — Create and manage payment charges. A charge represents a request for cryptocurrency payment from a customer.
 - [Coinbase Checkouts API](https://apis.io/apis/coinbase/coinbase-checkouts-api/) — Create and manage reusable checkout pages for accepting recurring or standardized payments.
-- [Coinbase Conversions API](https://apis.io/apis/coinbase/coinbase-conversions-api/) — Convert between stablecoin currencies on the exchange.
-- [Coinbase Currencies API](https://apis.io/apis/coinbase/coinbase-currencies-api/) — Retrieve information about supported currencies on the exchange.
-- [Coinbase Deposits API](https://apis.io/apis/coinbase/coinbase-deposits-api/) — View deposit information and payment methods for funding exchange accounts.
 - [Coinbase Events API](https://apis.io/apis/coinbase/coinbase-events-api/) — Retrieve webhook events that track the lifecycle of charges, checkouts, and invoices.
-- [Coinbase Fees API](https://apis.io/apis/coinbase/coinbase-fees-api/) — Retrieve transaction summary and fee information for the authenticated user.
 - [Coinbase Invoices API](https://apis.io/apis/coinbase/coinbase-invoices-api/) — Create and manage invoices for billing customers with cryptocurrency payment options.
-- [Coinbase Market Data API](https://apis.io/apis/coinbase/coinbase-market-data-api/) — Access public market data including products, order books, trades, and candles without authentication.
 - [Coinbase Orders API](https://apis.io/apis/coinbase/coinbase-orders-api/) — Create, cancel, and manage trading orders including market, limit, and stop-limit order types.
 - [Coinbase Portfolios API](https://apis.io/apis/coinbase/coinbase-portfolios-api/) — Create and manage portfolios for organizing trading activity and asset allocation.
-- [Coinbase Products API](https://apis.io/apis/coinbase/coinbase-products-api/) — Retrieve product information, market trades, product books, and candle data for trading pairs.
-- [Coinbase Profiles API](https://apis.io/apis/coinbase/coinbase-profiles-api/) — Manage exchange profiles and transfer funds between them.
 - [Coinbase Sell API](https://apis.io/apis/coinbase/coinbase-sell-api/) — Endpoints for discovering sell options and generating sell quotes for crypto-to-fiat transactions.
 - [Coinbase Session API](https://apis.io/apis/coinbase/coinbase-session-api/) — Manage session tokens for embedded onramp widget authentication.
 - [Coinbase Transactions API](https://apis.io/apis/coinbase/coinbase-transactions-api/) — View and create transactions including withdrawals and transfers.
 - [Coinbase Users API](https://apis.io/apis/coinbase/coinbase-users-api/) — Manage users associated with a portfolio.
 - [Coinbase Wallets API](https://apis.io/apis/coinbase/coinbase-wallets-api/) — Manage wallets within a portfolio for different asset types.
-- [Coinbase Withdrawals API](https://apis.io/apis/coinbase/coinbase-withdrawals-api/) — Manage crypto withdrawals from exchange accounts to external addresses or Coinbase accounts.
 - [Coinbase Developer Platform (CDP) API](https://apis.io/apis/coinbase/coinbase-developer-platform-cdp-api/) — Core CDP API v2 for onchain wallets, payments, trading, faucets, policies, and JSON-RPC access, authenticated with short-lived JWTs.
 - [Coinbase Advanced Trade API](https://apis.io/apis/coinbase/coinbase-advanced-trade-api/) — Programmatic spot trading, order management, and market data for the Coinbase retail exchange (Advanced Trade).
 - [Coinbase App API (Sign in with Coinbase)](https://apis.io/apis/coinbase/coinbase-app-api-sign-in-with-coinbase/) — Retail Coinbase App API v2 for accounts, addresses, transactions, buys/sells, with OAuth2 and API-key HMAC authentication.
 - [Coinbase Exchange API](https://apis.io/apis/coinbase/coinbase-exchange-api/) — Institutional/pro exchange REST and WebSocket API for order books, trading, and market data.
 - [Coinbase Prime API](https://apis.io/apis/coinbase/coinbase-prime-api/) — Institutional trading, custody, and portfolio management API for Coinbase Prime.
 - [Coinbase Commerce API](https://apis.io/apis/coinbase/coinbase-commerce-api/) — Crypto payments/checkout API for accepting cryptocurrency payments.
+- [Coinbase Customers API](https://apis.io/apis/coinbase/coinbase-customers-api/) — The Customers APIs enable developers to create and manage their end-user customers. Customers can be individuals or businesses and have various capabilities…
+- [Coinbase Deposit Destinations API](https://apis.io/apis/coinbase/coinbase-deposit-destinations-api/) — Deposit Destinations allow you to manage where funds can be deposited into your accounts. ## Crypto Deposit Destinations Crypto deposit destinations are…
+- [Coinbase Disbursements API](https://apis.io/apis/coinbase/coinbase-disbursements-api/) — Send funds from a CDP account you own to a Coinbase user account or an onchain address. Use disbursements for standalone refunds, rebates, and other payouts…
+- [Coinbase End User Account Management API](https://apis.io/apis/coinbase/coinbase-end-user-account-management-api/) — The End User Account Management APIs enable developers to manage the accounts belonging to their end users. End user accounts are typically created by end…
+- [Coinbase End User Accounts API](https://apis.io/apis/coinbase/coinbase-end-user-accounts-api/) — The End User Accounts APIs enable end users to directly create, manage, and use their accounts. They are typically accessed via the CDP Web SDK, which…
+- [Coinbase EVM Accounts API](https://apis.io/apis/coinbase/coinbase-evm-accounts-api/) — The EVM Account APIs enable you to create and use accounts across blockchains that are compatible with the Ethereum Virtual Machine (EVM). An **account** is…
+- [Coinbase EVM Smart Accounts API](https://apis.io/apis/coinbase/coinbase-evm-smart-accounts-api/) — The EVM Smart Account APIs enable you to create and manage Smart Account wallets across EVM-compatible blockchains. A **Smart Account** is an EVM account…
+- [Coinbase EVM Swaps API](https://apis.io/apis/coinbase/coinbase-evm-swaps-api/) — A swap refers to the act of exchanging one token for another. The EVM Swap APIs enable you to create and manage swaps. A swap process involves: 1. A user…
+- [Coinbase EVM Token Balances API](https://apis.io/apis/coinbase/coinbase-evm-token-balances-api/) — The EVM Token Balances APIs enable you to retrieve the balances of EVM addresses. This includes tokens (i.e. ERC-20s) and the native gas token of the…
+- [Coinbase Faucets API](https://apis.io/apis/coinbase/coinbase-faucets-api/) — The Faucet APIs enable you to request funds on supported test networks. Faucets are for testing purposes and make development easier by providing a source…
+- [Coinbase Health API](https://apis.io/apis/coinbase/coinbase-health-api/) — The `health.*` webhook payloads describe health status changes and maintenance window events for a CDP service or operation.
+- [Coinbase Mandates API](https://apis.io/apis/coinbase/coinbase-mandates-api/) — A mandate is a durable, revocable standing authorization to debit a funding `source`. It lets a merchant debit the same source repeatedly without the…
+- [Coinbase Onchain Data API](https://apis.io/apis/coinbase/coinbase-onchain-data-api/) — Query and analyze blockchain data with high performance and reliability. Features include real-time token balances, token discovery, and transaction history…
+- [Coinbase Onramp API](https://apis.io/apis/coinbase/coinbase-onramp-api/) — The v2 Onramp APIs are an evolution of our [v1 APIs](https://docs.cdp.coinbase.com/api-reference/rest-api/onramp-offramp/), designed to make the…
+- [Coinbase Payment Methods API](https://apis.io/apis/coinbase/coinbase-payment-methods-api/) — The Payment Methods APIs enable you to create and manage payment methods for accounts. Payment methods represent ways to send and receive payments, such as…
+- [Coinbase Payment Sessions API](https://apis.io/apis/coinbase/coinbase-payment-sessions-api/) — Payment Sessions track the full lifecycle of a merchant payment, from authorization through capture, void, or refund. Each session records every operation…
+- [Coinbase Policy Engine API](https://apis.io/apis/coinbase/coinbase-policy-engine-api/) — The Policy Engine APIs evaluate policies (a set of rules) to govern the behavior of accounts or projects, such as enforce allowlists and denylists. - A…
+- [Coinbase Solana Accounts API](https://apis.io/apis/coinbase/coinbase-solana-accounts-api/) — The Solana Account APIs enable you to create and use Solana accounts across SVM-compatible blockchains. An **account** is a private/public key pair that is…
+- [Coinbase Solana Token Balances API](https://apis.io/apis/coinbase/coinbase-solana-token-balances-api/) — The Solana Token Balances APIs enable you to retrieve the balances of Solana addresses. This includes SPL tokens and the native SOL token of the network. ##…
+- [Coinbase SQL API](https://apis.io/apis/coinbase/coinbase-sql-api-api/) — The SQL API enables you to write performant, high-freshness, and endlessly flexible SQL queries against onchain data.
+- [Coinbase Top-Up Links API](https://apis.io/apis/coinbase/coinbase-top-up-links-api/) — A Top-Up Link is a shareable hosted URL that lets a payer add funds to their balance. Create a link with **Create a Top-Up Link** and share the returned…
+- [Coinbase Transfers API](https://apis.io/apis/coinbase/coinbase-transfers-api/) — **Transfers** represent both the request and execution of fund transfers from a source to a target. They provide upfront fee quotes and track the complete…
+- [Coinbase Wallet Webhooks API](https://apis.io/apis/coinbase/coinbase-wallet-webhooks-api/) — The `wallet.activity.*` webhook payloads describe wallet activity, transaction, delegation, and signing events emitted by CDP.
+- [Coinbase Webhooks API](https://apis.io/apis/coinbase/coinbase-webhooks-api/) — Subscribe to real-time events across CDP products. Monitor onchain activity on Base mainnet, track onramp/offramp transactions, and receive instant…
+- [Coinbase x402 Facilitator API](https://apis.io/apis/coinbase/coinbase-x402-facilitator-api/) — The x402 payment protocol is an HTTP-based payment protocol that enables developers running resource servers to accept payments from users using a variety…
+- [Coinbase Account Management API](https://apis.io/apis/coinbase/coinbase-account-management-api/) — The Account Management API from Coinbase, for account management.
+- [Coinbase Advanced Transfer API](https://apis.io/apis/coinbase/coinbase-advanced-transfer-api/) — The Advanced Transfer API from Coinbase, for advanced transfer.
+- [Coinbase API Key Management API](https://apis.io/apis/coinbase/coinbase-api-key-management-api/) — The API Key Management API from Coinbase, for api key management.
+- [Coinbase Authentication API](https://apis.io/apis/coinbase/coinbase-authentication-api/) — The Authentication API from Coinbase, for authentication.
+- [Coinbase Combo Books API](https://apis.io/apis/coinbase/coinbase-combo-books-api/) — The Combo Books API from Coinbase, for combo books.
+- [Coinbase Commission API](https://apis.io/apis/coinbase/coinbase-commission-api/) — The Commission API from Coinbase, for commission.
+- [Coinbase Financing API](https://apis.io/apis/coinbase/coinbase-financing-api/) — The Financing API from Coinbase, for financing.
+- [Coinbase Futures API](https://apis.io/apis/coinbase/coinbase-futures-api/) — The Futures API from Coinbase, for futures.
+- [Coinbase Invoice API](https://apis.io/apis/coinbase/coinbase-invoice-api/) — The Invoice API from Coinbase, for invoice.
+- [Coinbase Market Data API](https://apis.io/apis/coinbase/coinbase-market-data-api/) — The Market Data API from Coinbase, for market data.
+- [Coinbase Onchain Address Book API](https://apis.io/apis/coinbase/coinbase-onchain-address-book-api/) — The Onchain Address Book API from Coinbase, for onchain address book.
+- [Coinbase Positions API](https://apis.io/apis/coinbase/coinbase-positions-api/) — The Positions API from Coinbase, for positions.
+- [Coinbase Products API](https://apis.io/apis/coinbase/coinbase-products-api/) — The Products API from Coinbase, for products.
+- [Coinbase Session Management API](https://apis.io/apis/coinbase/coinbase-session-management-api/) — The Session Management API from Coinbase, for session management.
+- [Coinbase Staking API](https://apis.io/apis/coinbase/coinbase-staking-api/) — The Staking API from Coinbase, for staking.
+- [Coinbase Subscription Management API](https://apis.io/apis/coinbase/coinbase-subscription-management-api/) — Subscription works as [notifications](#notifications), so users will automatically (after subscribing) receive messages from the server. Overview for each…
+- [Coinbase Supporting API](https://apis.io/apis/coinbase/coinbase-supporting-api/) — The Supporting API from Coinbase, for supporting.
+- [Coinbase Trading API](https://apis.io/apis/coinbase/coinbase-trading-api/) — The Trading API from Coinbase, for trading.
+- [Coinbase Travel Rule API](https://apis.io/apis/coinbase/coinbase-travel-rule-api/) — The Travel Rule API from Coinbase, for travel rule.
+- [Coinbase Wallet API](https://apis.io/apis/coinbase/coinbase-wallet-api/) — The Wallet API from Coinbase, for wallet.
 
 ### Published properties
 
@@ -142,12 +179,6 @@ Individual events and webhooks the provider emits.
 - [/ticker_batch](https://apis.io/channels/coinbase/ticker-batch/)
 - [/user](https://apis.io/channels/coinbase/user/)
 - [/webhook](https://apis.io/channels/coinbase/webhook/)
-
-#### GraphQL (1)
-
-GraphQL schemas.
-
-- [Moved to /providers/coinbase/](https://apis.io/graphqls/coinbase/coinbase-graphql/)
 
 #### MCP servers (1)
 
@@ -241,6 +272,37 @@ Postman and Open Collection request collections.
 - [Coinbase Advanced Trade Accounts Profiles API](https://apis.io/collections/coinbase/open-coinbase-profiles-api/)
 - …and 32 more published on APIs.io
 
+#### Overlays (41)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Coinbase Accounts Api Phrasing Overlay](https://apis.io/overlays/coinbase/coinbase-accounts-api-phrasing-overlay/)
+- [Coinbase Activities Api Phrasing Overlay](https://apis.io/overlays/coinbase/coinbase-activities-api-phrasing-overlay/)
+- [Coinbase Address Book Api Phrasing Overlay](https://apis.io/overlays/coinbase/coinbase-address-book-api-phrasing-overlay/)
+- [Coinbase Allocations Api Phrasing Overlay](https://apis.io/overlays/coinbase/coinbase-allocations-api-phrasing-overlay/)
+- [Coinbase Assets Api Phrasing Overlay](https://apis.io/overlays/coinbase/coinbase-assets-api-phrasing-overlay/)
+- [Coinbase Balances Api Phrasing Overlay](https://apis.io/overlays/coinbase/coinbase-balances-api-phrasing-overlay/)
+- [Coinbase Buy Api Phrasing Overlay](https://apis.io/overlays/coinbase/coinbase-buy-api-phrasing-overlay/)
+- [Coinbase Charges Api Phrasing Overlay](https://apis.io/overlays/coinbase/coinbase-charges-api-phrasing-overlay/)
+- [Coinbase Checkouts Api Phrasing Overlay](https://apis.io/overlays/coinbase/coinbase-checkouts-api-phrasing-overlay/)
+- [Coinbase Customers Api Phrasing Overlay](https://apis.io/overlays/coinbase/coinbase-customers-api-phrasing-overlay/)
+- [Coinbase Deposit Destinations Api Phrasing Overlay](https://apis.io/overlays/coinbase/coinbase-deposit-destinations-api-phrasing-overlay/)
+- [Coinbase Disbursements Api Phrasing Overlay](https://apis.io/overlays/coinbase/coinbase-disbursements-api-phrasing-overlay/)
+- [Coinbase End User Account Management Api Phrasing Overlay](https://apis.io/overlays/coinbase/coinbase-end-user-account-management-api-phrasing-overlay/)
+- [Coinbase End User Accounts Api Phrasing Overlay](https://apis.io/overlays/coinbase/coinbase-end-user-accounts-api-phrasing-overlay/)
+- [Coinbase Events Api Phrasing Overlay](https://apis.io/overlays/coinbase/coinbase-events-api-phrasing-overlay/)
+- [Coinbase Evm Accounts Api Phrasing Overlay](https://apis.io/overlays/coinbase/coinbase-evm-accounts-api-phrasing-overlay/)
+- [Coinbase Evm Smart Accounts Api Phrasing Overlay](https://apis.io/overlays/coinbase/coinbase-evm-smart-accounts-api-phrasing-overlay/)
+- [Coinbase Evm Swaps Api Phrasing Overlay](https://apis.io/overlays/coinbase/coinbase-evm-swaps-api-phrasing-overlay/)
+- [Coinbase Evm Token Balances Api Phrasing Overlay](https://apis.io/overlays/coinbase/coinbase-evm-token-balances-api-phrasing-overlay/)
+- [Coinbase Faucets Api Phrasing Overlay](https://apis.io/overlays/coinbase/coinbase-faucets-api-phrasing-overlay/)
+- [Coinbase Invoices Api Phrasing Overlay](https://apis.io/overlays/coinbase/coinbase-invoices-api-phrasing-overlay/)
+- [Coinbase Mandates Api Phrasing Overlay](https://apis.io/overlays/coinbase/coinbase-mandates-api-phrasing-overlay/)
+- [Coinbase Onchain Data Api Phrasing Overlay](https://apis.io/overlays/coinbase/coinbase-onchain-data-api-phrasing-overlay/)
+- [Coinbase Onramp Api Phrasing Overlay](https://apis.io/overlays/coinbase/coinbase-onramp-api-phrasing-overlay/)
+- [Coinbase Orders Api Phrasing Overlay](https://apis.io/overlays/coinbase/coinbase-orders-api-phrasing-overlay/)
+- …and 16 more published on APIs.io
+
 #### Governance rules (3)
 
 Spectral rulesets for the provider's contracts.
@@ -281,25 +343,25 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.coinbase.com/)
 - [Documentation](https://docs.cdp.coinbase.com/)
+- [Getting started](https://docs.cdp.coinbase.com/wallets/quickstart/user-auth)
 - [Support](https://help.coinbase.com/)
 - [Blog](https://www.coinbase.com/blog)
-- [Terms of service](https://www.coinbase.com/legal/user-agreement)
 - [Privacy policy](https://www.coinbase.com/legal/privacy)
 
 ## API Evangelist rating
 
-**Kin Score 54.8** — strong · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 54.9** — strong · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 71.7 |
-| Contract quality | 71.4 |
+| Contract quality | 76.0 |
 | Contract governance | 31.8 |
-| Operational transparency | 31.6 |
+| Operational transparency | 28.6 |
 | Developer ergonomics | 67.9 |
-| Access clarity | 25.0 |
+| Access clarity | 29.8 |
 
-**Agent readiness 48.8** — agent-native
+**Agent readiness 62.4** — agent-native
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -307,23 +369,28 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Access | derived (partial credit) |
 | Reversibility Documented | documented (partial credit) |
 | MCP Server | platform (partial credit) |
-| Auth Clarity | bearer (partial credit) |
+| Auth Clarity | served (partial credit) |
 | Idempotency | verified |
 | Error Semantics | verified |
 | OpenAPI Examples | verified |
 | Rate Limit Signal | derived (partial credit) |
-| Event Surface Described | yes |
+| Event Surface Described | verified |
 | Agent Skills | yes |
 | Well Known Catalog | — |
 | Consent Identity | — |
 | Agent Card | — |
-| Dry Run Mode | — |
-| Delegated Identity | — |
+| Dry Run Mode | yes |
+| Delegated Identity | served (partial credit) |
 | Protected Resource Metadata | — |
-| Dynamic Client Registration | — |
+| Dynamic Client Registration | yes |
 | Agentic Commerce | — |
 | Pagination Ratio | paginated |
 | Operation Distinctiveness | mostly (partial credit) |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 27.7** — Payments
 
