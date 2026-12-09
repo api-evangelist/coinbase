@@ -72,7 +72,7 @@ Coinbase is a leading cryptocurrency platform providing trading, custody, and pa
 
 Everything profiled for Coinbase is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/coinbase/](https://apis.io/providers/coinbase/)** — or go straight to one of the APIs or properties below.
 
-### APIs (72)
+### APIs (74)
 
 - [Coinbase Wallet SDK](https://apis.io/apis/coinbase/wallet-sdk/) — The Coinbase Wallet SDK allows developers to integrate Coinbase Wallet connectivity into decentralized applications. It provides a streamlined interface for…
 - [Coinbase Data API](https://apis.io/apis/coinbase/data-api/) — The Coinbase Data API provides developers with access to cryptocurrency market data, blockchain analytics, and pricing information. It delivers real-time…
@@ -146,6 +146,8 @@ Everything profiled for Coinbase is published on APIs.io rather than in this rep
 - [Coinbase Trading API](https://apis.io/apis/coinbase/coinbase-trading-api/) — The Trading API from Coinbase, for trading.
 - [Coinbase Travel Rule API](https://apis.io/apis/coinbase/coinbase-travel-rule-api/) — The Travel Rule API from Coinbase, for travel rule.
 - [Coinbase Wallet API](https://apis.io/apis/coinbase/coinbase-wallet-api/) — The Wallet API from Coinbase, for wallet.
+- [Coinbase Lend API](https://apis.io/apis/coinbase/coinbase-lend-api/) — Lend APIs let your end users earn yield through vaults you deploy in the CDP Portal on top of a catalog vault, such as Morpho's Steakhouse USDC vault. End…
+- [Coinbase Onramp (App2App) API](https://apis.io/apis/coinbase/coinbase-onramp-app2app-api/) — Onramp APIs used by partner mobile apps for the app-to-app handoff into the Coinbase retail app. Both flows have the same shape: your backend mints a…
 
 ### Published properties
 
@@ -192,7 +194,7 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Coinbase Agentic Access](https://apis.io/agentic-access/coinbase/coinbase-agentic-access/)
 
-#### JSON Schema (65)
+#### JSON Schema (102)
 
 The data models the API reads and writes.
 
@@ -211,17 +213,17 @@ The data models the API reads and writes.
 - [Candle](https://apis.io/schemas/coinbase/coinbase-candle/)
 - [Coinbase Commerce Charge](https://apis.io/schemas/coinbase/coinbase-charge/)
 - [Checkout](https://apis.io/schemas/coinbase/coinbase-checkout/)
-- [Conversion](https://apis.io/schemas/coinbase/coinbase-conversion/)
-- [CreateChargeRequest](https://apis.io/schemas/coinbase/coinbase-create-charge-request/)
-- [CreateCheckoutRequest](https://apis.io/schemas/coinbase/coinbase-create-checkout-request/)
-- [CreateInvoiceRequest](https://apis.io/schemas/coinbase/coinbase-create-invoice-request/)
-- [CreateOrderRequest_3](https://apis.io/schemas/coinbase/coinbase-create-order-request-3/)
-- [CreateChargeRequest](https://apis.io/schemas/coinbase/coinbase-createchargerequest/)
-- [CreateCheckoutRequest](https://apis.io/schemas/coinbase/coinbase-createcheckoutrequest/)
-- [CreateInvoiceRequest](https://apis.io/schemas/coinbase/coinbase-createinvoicerequest/)
-- [CreateOrderRequest](https://apis.io/schemas/coinbase/coinbase-createorderrequest/)
-- [Currency](https://apis.io/schemas/coinbase/coinbase-currency/)
-- …and 40 more published on APIs.io
+- [coinbase.public_rest_api.ActivityCreationResponse](https://apis.io/schemas/coinbase/coinbase-coinbase-public-rest-api-activity-creation-response/)
+- [coinbase.public_rest_api.AddressGroup](https://apis.io/schemas/coinbase/coinbase-coinbase-public-rest-api-address-group/)
+- [coinbase.public_rest_api.AdvancedTransfer](https://apis.io/schemas/coinbase/coinbase-coinbase-public-rest-api-advanced-transfer/)
+- [coinbase.public_rest_api.beta.GetRewardsRateResponse](https://apis.io/schemas/coinbase/coinbase-coinbase-public-rest-api-beta-get-rewards-rate-response/)
+- [coinbase.public_rest_api.CancelAdvancedTransferResponse](https://apis.io/schemas/coinbase/coinbase-coinbase-public-rest-api-cancel-advanced-transfer-response/)
+- [coinbase.public_rest_api.CreateAdvancedTransferResponse](https://apis.io/schemas/coinbase/coinbase-coinbase-public-rest-api-create-advanced-transfer-response/)
+- [Candle response structure](https://apis.io/schemas/coinbase/coinbase-coinbase-public-rest-api-get-candles-response/)
+- [coinbase.public_rest_api.GetCrossMarginPrimeOverviewResponse](https://apis.io/schemas/coinbase/coinbase-coinbase-public-rest-api-get-cross-margin-prime-overview-response/)
+- [coinbase.public_rest_api.GetCrossMarginRiskParametersResponse](https://apis.io/schemas/coinbase/coinbase-coinbase-public-rest-api-get-cross-margin-risk-parameters-response/)
+- [coinbase.public_rest_api.GetDerivativePositionsResponse](https://apis.io/schemas/coinbase/coinbase-coinbase-public-rest-api-get-derivative-positions-response/)
+- …and 77 more published on APIs.io
 
 #### JSON Structure (1)
 
@@ -318,6 +320,12 @@ Authentication, trust centre, and vulnerability disclosure.
 - [Coinbase Authentication](https://apis.io/security/coinbase/coinbase-authentication/)
 - [Coinbase Domain Security](https://apis.io/security/coinbase/coinbase-domain-security/)
 - [Coinbase Vulnerability Disclosure](https://apis.io/security/coinbase/coinbase-vulnerability-disclosure/)
+
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [Coinbase Scopes](https://apis.io/scopes/coinbase/coinbase-scopes/)
 
 #### Plans and pricing (1)
 
